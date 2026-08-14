@@ -1,0 +1,9 @@
+Checkpoint keys: ['model_state', 'arch', 'input_dim', 'n_classes', 'class_to_name', 'target_len', 'val_acc', 'epoch']
+arch: gru
+input_dim: 258
+n_classes: 64
+target_len: 60
+val_acc: 0.9372937293729373
+epoch: 44
+CHECKPOINT LOADS SUCCESSFULLY: model ready for inference
+n_params: 570181

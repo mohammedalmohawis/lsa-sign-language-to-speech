@@ -1,0 +1,80 @@
+accuracy=0.9108 macro_f1=0.8921 mean_latency_ms=8.61
+Wrote <project-root>/models_saved/eval_report.json
+
+=== FULL EVALUATION REPORT ===
+eval_split: test_signers=[9, 10], n_test_clips=594
+arch: gru, trained_epoch: 44
+accuracy: 0.9108
+macro_precision: 0.9082
+macro_recall: 0.9073
+macro_f1: 0.8921
+latency_ms: {'mean': 8.61029904545457, 'p50': 8.475120500000877, 'p95': 11.870765500000768}
+fps_mean: 116.1
+device: cpu
+trained_at: 2026-08-14T10:55:15.785606+00:00
+
+=== PER-CLASS METRICS (all 64) ===
+Accept          P=1.000 R=0.500 F1=0.667 support=10
+Appear          P=0.909 R=1.000 F1=0.952 support=10
+Argentina       P=1.000 R=1.000 F1=1.000 support=10
+Away            P=0.769 R=1.000 F1=0.870 support=10
+Barbecue        P=1.000 R=1.000 F1=1.000 support=10
+Bathe           P=1.000 R=1.000 F1=1.000 support=10
+Birthday        P=1.000 R=0.900 F1=0.947 support=10
+Bitter          P=0.625 R=1.000 F1=0.769 support=10
+Born            P=0.375 R=1.000 F1=0.545 support=3
+Breakfast       P=1.000 R=1.000 F1=1.000 support=10
+Bright          P=0.000 R=0.000 F1=0.000 support=10
+Buy             P=1.000 R=1.000 F1=1.000 support=10
+Call            P=0.909 R=1.000 F1=0.952 support=10
+Candy           P=0.667 R=1.000 F1=0.800 support=10
+Catch           P=1.000 R=1.000 F1=1.000 support=10
+Chewing-gum     P=1.000 R=1.000 F1=1.000 support=10
+Coin            P=0.909 R=1.000 F1=0.952 support=10
+Colors          P=1.000 R=0.833 F1=0.909 support=6
+Copy            P=1.000 R=1.000 F1=1.000 support=10
+Country         P=0.833 R=1.000 F1=0.909 support=10
+Dance           P=1.000 R=0.778 F1=0.875 support=9
+Deaf            P=1.000 R=0.500 F1=0.667 support=10
+Drawer          P=0.333 R=1.000 F1=0.500 support=1
+Enemy           P=1.000 R=0.600 F1=0.750 support=10
+Find            P=0.875 R=0.700 F1=0.778 support=10
+Food            P=1.000 R=0.800 F1=0.889 support=10
+Give            P=1.000 R=0.857 F1=0.923 support=7
+Green           P=0.889 R=0.800 F1=0.842 support=10
+Help            P=1.000 R=1.000 F1=1.000 support=10
+Hungry          P=1.000 R=0.333 F1=0.500 support=3
+Last name       P=0.909 R=1.000 F1=0.952 support=10
+Learn           P=0.909 R=1.000 F1=0.952 support=10
+Light-blue      P=1.000 R=1.000 F1=1.000 support=6
+Man             P=1.000 R=1.000 F1=1.000 support=5
+Map             P=1.000 R=1.000 F1=1.000 support=10
+Milk            P=1.000 R=1.000 F1=1.000 support=10
+Mock            P=0.909 R=1.000 F1=0.952 support=10
+Music           P=1.000 R=1.000 F1=1.000 support=10
+Name            P=0.833 R=1.000 F1=0.909 support=10
+None            P=1.000 R=0.900 F1=0.947 support=10
+Opaque          P=1.000 R=0.700 F1=0.824 support=10
+Patience        P=1.000 R=1.000 F1=1.000 support=10
+Perfume         P=1.000 R=1.000 F1=1.000 support=10
+Photo           P=1.000 R=1.000 F1=1.000 support=10
+Pink            P=1.000 R=1.000 F1=1.000 support=10
+Realize         P=1.000 R=0.667 F1=0.800 support=9
+Red             P=0.818 R=0.900 F1=0.857 support=10
+Rice            P=0.909 R=1.000 F1=0.952 support=10
+Run             P=0.909 R=1.000 F1=0.952 support=10
+Ship            P=0.909 R=1.000 F1=0.952 support=10
+Shut down       P=1.000 R=1.000 F1=1.000 support=10
+Skimmer         P=0.471 R=0.800 F1=0.593 support=10
+Son             P=0.909 R=1.000 F1=0.952 support=10
+Spaghetti       P=0.909 R=1.000 F1=0.952 support=10
+Sweet milk      P=1.000 R=0.900 F1=0.947 support=10
+Thanks          P=1.000 R=1.000 F1=1.000 support=10
+To land         P=0.900 R=0.900 F1=0.900 support=10
+Trap            P=0.900 R=0.900 F1=0.900 support=10
+Uruguay         P=0.833 R=1.000 F1=0.909 support=10
+Water           P=1.000 R=0.900 F1=0.947 support=10
+Where           P=1.000 R=1.000 F1=1.000 support=5
+Women           P=1.000 R=1.000 F1=1.000 support=10
+Yellow          P=1.000 R=1.000 F1=1.000 support=10
+Yogurt          P=1.000 R=0.900 F1=0.947 support=10

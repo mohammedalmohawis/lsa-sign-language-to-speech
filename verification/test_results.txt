@@ -1,0 +1,62 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.9.6, pytest-8.4.2, pluggy-1.6.0 -- <project-root>/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: <project-root>
+plugins: anyio-4.12.1
+collecting ... collected 25 items
+
+tests/test_backend_api.py::test_health PASSED                            [  4%]
+tests/test_backend_api.py::test_signs_returns_full_lsa64_vocab PASSED    [  8%]
+tests/test_backend_api.py::test_metrics_503_when_untrained PASSED        [ 12%]
+tests/test_backend_api.py::test_tts_rejects_empty_text PASSED            [ 16%]
+tests/test_backend_api.py::test_tts_produces_playable_audio PASSED       [ 20%]
+tests/test_backend_api.py::test_audio_endpoint_rejects_path_traversal PASSED [ 24%]
+tests/test_boundary.py::test_hand_motion_energy_zero_when_static PASSED  [ 28%]
+tests/test_boundary.py::test_hand_motion_energy_positive_when_moving PASSED [ 32%]
+tests/test_boundary.py::test_segmenter_emits_start_then_end_for_move_then_rest PASSED [ 36%]
+tests/test_boundary.py::test_segmenter_no_event_when_never_moving PASSED [ 40%]
+tests/test_gloss_to_text.py::test_empty_glosses PASSED                   [ 44%]
+tests/test_gloss_to_text.py::test_single_gloss_statement PASSED          [ 48%]
+tests/test_gloss_to_text.py::test_multi_gloss_joins_and_capitalizes PASSED [ 52%]
+tests/test_gloss_to_text.py::test_question_word_first PASSED             [ 56%]
+tests/test_gloss_to_text.py::test_dedupes_consecutive_repeats PASSED     [ 60%]
+tests/test_gloss_to_text.py::test_format_raw_prediction_log_passthrough_and_rounding PASSED [ 64%]
+tests/test_preprocessing.py::test_normalize_sequence_centers_on_shoulders PASSED [ 68%]
+tests/test_preprocessing.py::test_normalize_sequence_empty PASSED        [ 72%]
+tests/test_preprocessing.py::test_pad_or_truncate_pads_short_sequence PASSED [ 76%]
+tests/test_preprocessing.py::test_pad_or_truncate_truncates_long_sequence PASSED [ 80%]
+tests/test_preprocessing.py::test_pad_or_truncate_exact_length PASSED    [ 84%]
+tests/test_temporal_model.py::test_gru_forward_shape_and_finite PASSED   [ 88%]
+tests/test_temporal_model.py::test_transformer_forward_shape_and_finite PASSED [ 92%]
+tests/test_temporal_model.py::test_build_model_rejects_unknown_arch PASSED [ 96%]
+tests/test_temporal_model.py::test_gru_backward_pass_produces_gradients PASSED [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64
+  <project-root>/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:64: PyparsingDeprecationWarning: 'oneOf' deprecated - use 'one_of'
+    prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85
+  <project-root>/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:85: PyparsingDeprecationWarning: 'parseString' deprecated - use 'parse_string'
+    parse = parser.parseString(pattern)
+
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89
+  <project-root>/.venv/lib/python3.9/site-packages/matplotlib/_fontconfig_pattern.py:89: PyparsingDeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+    parser.resetCache()
+
+.venv/lib/python3.9/site-packages/matplotlib/_mathtext.py:45
+  <project-root>/.venv/lib/python3.9/site-packages/matplotlib/_mathtext.py:45: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+    ParserElement.enablePackrat()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 25 passed, 14 warnings in 7.19s ========================
