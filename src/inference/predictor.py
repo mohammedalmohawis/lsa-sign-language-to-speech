@@ -27,7 +27,15 @@ class SignPredictor:
                 f"No trained model found at {ckpt_path}. Run src/training/train.py first."
             )
         self.device = torch.device(device)
-        ckpt = torch.load(ckpt_path, map_location=self.device)
+        # weights_only=True blocks ordinary pickle-based code execution from a
+        # malicious checkpoint, but isn't a complete guarantee on the pinned
+        # torch==2.2.2: CVE-2025-32434 and CVE-2026-24747 both bypass it,
+        # fixed in torch 2.6.0 and 2.10.0 respectively, so protection from
+        # both requires torch 2.10.0, which requires Python 3.10+ — out of
+        # scope for this fix. Kept as defense-in-depth: best.pt is a
+        # repo-committed artifact from this project's own training pipeline,
+        # never untrusted input.
+        ckpt = torch.load(ckpt_path, map_location=self.device, weights_only=True)
         self.class_to_name = {int(k): v for k, v in ckpt["class_to_name"].items()}
         self.target_len = ckpt["target_len"]
         self.model = build_model(ckpt["arch"], input_dim=ckpt["input_dim"], n_classes=ckpt["n_classes"])

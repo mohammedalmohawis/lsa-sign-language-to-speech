@@ -39,7 +39,9 @@ CKPT_PATH = SAVE_DIR / "best.pt"
 def main():
     device = torch.device("cpu")  # latency numbers should reflect realistic deployment (CPU laptop)
 
-    ckpt = torch.load(CKPT_PATH, map_location=device)
+    # weights_only=True as defense-in-depth; see src/inference/predictor.py for
+    # why this isn't a complete guarantee on the pinned torch==2.2.2.
+    ckpt = torch.load(CKPT_PATH, map_location=device, weights_only=True)
     class_to_name = {int(k): v for k, v in ckpt["class_to_name"].items()}
     n_classes = ckpt["n_classes"]
     labels_sorted = [class_to_name[i] for i in range(n_classes)]
