@@ -111,7 +111,10 @@ cd frontend && npm install && cd ..
 
 # Terminal 1
 source .venv/bin/activate
-uvicorn src.backend.main:app --reload --port 8000
+# --ws-max-size caps a single /ws/live message at 2MB (matching
+# MAX_WS_FRAME_BYTES in src/backend/main.py) — without it, uvicorn's own
+# default is the real limit regardless of the app-level check.
+uvicorn src.backend.main:app --reload --port 8000 --ws-max-size 2097152
 
 # Terminal 2
 cd frontend && npm run dev
@@ -136,7 +139,7 @@ cd frontend && npm install && cd ..
 
 # Terminal 1
 source .venv/bin/activate
-uvicorn src.backend.main:app --reload --port 8000
+uvicorn src.backend.main:app --reload --port 8000 --ws-max-size 2097152
 
 # Terminal 2
 cd frontend && npm run dev
@@ -160,7 +163,7 @@ cd ..
 
 # Terminal 1
 .venv\Scripts\Activate.ps1
-uvicorn src.backend.main:app --reload --port 8000
+uvicorn src.backend.main:app --reload --port 8000 --ws-max-size 2097152
 
 # Terminal 2 (new window)
 cd frontend
